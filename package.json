@@ -1,0 +1,22 @@
+{
+  "name": "student-management-api",
+  "version": "1.0.0",
+  "description": "Student Management Backend with CRUD operations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "student",
+    "management",
+    "crud",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  }
+}
